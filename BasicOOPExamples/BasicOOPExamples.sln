@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BasicOOPExamples", "BasicOOPExamples\BasicOOPExamples.csproj", "{1830911F-3221-43DE-95EF-CB2194E51DCD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1830911F-3221-43DE-95EF-CB2194E51DCD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1830911F-3221-43DE-95EF-CB2194E51DCD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1830911F-3221-43DE-95EF-CB2194E51DCD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1830911F-3221-43DE-95EF-CB2194E51DCD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D3D491E4-DB46-47A2-928A-40D8015A3190}
+	EndGlobalSection
+EndGlobal
